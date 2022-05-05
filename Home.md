@@ -5,7 +5,7 @@ Create file `.github/workflows/` with following contents:
 ```
 on:
   schedule:
-    - cron: "0 * * * *"
+    - cron:  '0 0 * * *' # UTC == 2 AM EET
 
 name: Scan production for security updates
 
