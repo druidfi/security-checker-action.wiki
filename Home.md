@@ -21,7 +21,7 @@ jobs:
         with:
           ref: 'main'
 
-      - uses: druidfi/security-checker-action@main
+      - uses: druidfi/security-checker-action@v1
         with:
           format: markdown
         id: security-updates
