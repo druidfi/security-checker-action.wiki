@@ -19,7 +19,7 @@ jobs:
 
       - uses: actions/checkout@v3
         with:
-          ref: 'main'
+          ref: 'main' # Use productin branch
 
       - uses: druidfi/security-checker-action@v1
         with:
